@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Goal | KPI Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>KPI Portal</h2>
+    </header>
+
+    <main class="form-container">
+
+        <h1>Create New Goal</h1>
+        <p>Define your performance goal for this cycle.</p>
+
+        <form id="goalForm">
+
+            <div class="form-group">
+                <label for="goalTitle">Goal Title</label>
+                <input
+                    type="text"
+                    id="goalTitle"
+                    placeholder="Enter your goal"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="goalDescription">Description</label>
+                <textarea
+                    id="goalDescription"
+                    placeholder="Describe your goal"
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="keyResult">Key Result</label>
+                <input
+                    type="text"
+                    id="keyResult"
+                    placeholder="How will you measure success?"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="target">Target</label>
+                <input
+                    type="text"
+                    id="target"
+                    placeholder="e.g. Complete 5 tasks"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="weightage">Weightage (%)</label>
+                <input
+                    type="number"
+                    id="weightage"
+                    min="1"
+                    max="100"
+                    placeholder="Enter weightage"
+                    required
+                >
+                <p id="weightageInfo">
+    Weightage already assigned: 0%
+</p>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Save Goal
+            </button>
+
+        </form>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
